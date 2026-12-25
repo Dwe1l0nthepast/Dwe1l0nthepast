@@ -74,8 +74,8 @@ THEMES = {
         "chrome": "#161b22",
         "panel": "#131820",
         "tile": "#161b22",
-        "border": "#30363d",
-        "border_soft": "#21262d",
+        "border": "#38404a",
+        "border_soft": "#262c36",
         "track": "#21262d",
         "text": "#e6edf3",
         "subtext": "#8b949e",
@@ -96,35 +96,6 @@ THEMES = {
             "#bc8cff",
             "#39c5cf",
             "#f0883e",
-        ],
-    },
-    "light": {
-        "bg": "#ffffff",
-        "chrome": "#f6f8fa",
-        "panel": "#f6f8fa",
-        "tile": "#f6f8fa",
-        "border": "#d0d7de",
-        "border_soft": "#e5e9ee",
-        "track": "#eaeef2",
-        "text": "#1f2328",
-        "subtext": "#59636e",
-        "muted": "#6e7781",
-        "green": "#1a7f37",
-        "cyan": "#0969da",
-        "teal": "#1b7c83",
-        "orange": "#bc4c00",
-        "purple": "#8250df",
-        "yellow": "#9a6700",
-        "red": "#cf222e",
-        "ansi": [
-            "#24292f",
-            "#cf222e",
-            "#1a7f37",
-            "#9a6700",
-            "#0969da",
-            "#8250df",
-            "#1b7c83",
-            "#bc4c00",
         ],
     },
 }
@@ -182,17 +153,17 @@ def fetch_rss_posts(limit: int = 5) -> tuple[list[dict[str, str]], int]:
 def fetch_github_stats() -> dict:
     """Fetch live profile metrics from GitHub GraphQL API when token is available."""
     fallback = {
-        "contributions": 418,
+        "contributions": 420,
         "public_repos": 17,
         "stars": 0,
         "followers": 3,
         "created_year": 2021,
         "languages": [
-            ("C++", 30.5, LANG_COLORS["C++"]),
-            ("TypeScript", 25.0, LANG_COLORS["TypeScript"]),
-            ("Python", 22.0, LANG_COLORS["Python"]),
-            ("Go", 12.5, LANG_COLORS["Go"]),
-            ("Astro", 10.0, LANG_COLORS["Astro"]),
+            ("Python", 50.4, LANG_COLORS["Python"]),
+            ("Go", 20.3, LANG_COLORS["Go"]),
+            ("JavaScript", 11.7, LANG_COLORS["JavaScript"]),
+            ("TypeScript", 11.0, LANG_COLORS["TypeScript"]),
+            ("C++", 6.6, LANG_COLORS["C++"]),
         ],
     }
 
@@ -539,41 +510,37 @@ def render_stats_svg(theme_name: str, stats: dict, post_count: int, synced_date:
 '''
 
 
-def render_initial_snake_svg(theme_name: str) -> str:
-    """Fallback terminal-styled contribution snake SVG before Platane/snk first runs."""
-    t = THEMES[theme_name]
-    levels = (
-        ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"]
-        if theme_name == "dark"
-        else ["#ebedf0", "#9be9a8", "#40c463", "#30a14e", "#216e39"]
-    )
-    snake_color = "#f0883e" if theme_name == "dark" else "#e36209"
+def render_terminal_snake_svg(raw_snake_svg: str) -> str:
+    """Wrap Platane/snk SVG inside a matching dark terminal window frame."""
+    t = THEMES["dark"]
+    match = re.search(r"<svg\b[^>]*>(.*)</svg>", raw_snake_svg, flags=re.DOTALL)
+    inner_body = match.group(1) if match else ""
+    vb_match = re.search(r'viewBox="([^"]+)"', raw_snake_svg)
+    viewbox = vb_match.group(1) if vb_match else "-16 -32 880 192"
 
-    cells: list[str] = []
-    cols, rows = 51, 7
-    cell, gap = 12, 3
-    ox, oy = 44, 24
-    snake_path = {(22, 3), (23, 3), (24, 3), (25, 3), (26, 3), (26, 2), (27, 2)}
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 232" width="850" height="232" role="img" aria-label="Dwe1l0nthepast GitHub contribution snake terminal">
+  <style>
+    .term-mono {{
+      font-family: {FONT_STACK};
+    }}
+  </style>
 
-    for c in range(cols):
-        for r in range(rows):
-            x = ox + c * (cell + gap)
-            y = oy + r * (cell + gap)
-            if (c, r) in snake_path:
-                fill = snake_color
-            else:
-                v = ((c * 7 + r * 13) % 11)
-                lvl = 0 if c < 25 and v < 7 else (v % 5)
-                fill = levels[lvl]
-            cells.append(f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="2.5" fill="{fill}" />')
+  <!-- Outer Terminal Window -->
+  <rect x="1" y="1" width="848" height="230" rx="12" fill="{t['bg']}" stroke="{t['border']}" stroke-width="1.2" />
 
-    grid_svg = "\n    ".join(cells)
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 156" width="850" height="156" role="img" aria-label="GitHub contribution snake preview">
-  <rect x="1" y="1" width="848" height="154" rx="12" fill="{t['bg']}" stroke="{t['border']}" stroke-width="1.2" />
-  <g>
-    {grid_svg}
-  </g>
-  <text x="425" y="142" text-anchor="middle" font-family="{FONT_STACK}" font-size="10.5" fill="{t['muted']}">contribution snake initializes automatically via GitHub Actions</text>
+  <!-- Titlebar -->
+  <path d="M13 1 H837 Q849 1 849 13 V36 H1 V13 Q1 1 13 1 Z" fill="{t['chrome']}" />
+  <line x1="1" y1="36" x2="849" y2="36" stroke="{t['border']}" stroke-width="1" />
+  <circle cx="22" cy="19" r="5" fill="#ff5f56" />
+  <circle cx="39" cy="19" r="5" fill="#ffbd2e" />
+  <circle cx="56" cy="19" r="5" fill="#27c93f" />
+  <text x="425" y="23" text-anchor="middle" class="term-mono" font-size="12" fill="{t['subtext']}">dwe1l0nthepast@github: ~/contributions — snake</text>
+  <text x="826" y="23" text-anchor="end" class="term-mono" font-size="10.5" fill="{t['muted']}">52W GRID</text>
+
+  <!-- Embedded Animated Snake SVG -->
+  <svg x="16" y="44" width="818" height="178" viewBox="{viewbox}">
+    {inner_body}
+  </svg>
 </svg>
 '''
 
@@ -608,19 +575,28 @@ def main() -> None:
 
     now_cst = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime("%Y-%m-%d")
 
-    for theme in ("dark", "light"):
-        hero_svg = render_hero_svg(theme, stats, post_count)
-        (ASSETS_DIR / f"terminal-hero-{theme}.svg").write_text(hero_svg, encoding="utf-8", newline="\n")
+    hero_svg = render_hero_svg("dark", stats, post_count)
+    (ASSETS_DIR / "terminal-hero.svg").write_text(hero_svg, encoding="utf-8", newline="\n")
 
-        stats_svg = render_stats_svg(theme, stats, post_count, now_cst)
-        (ASSETS_DIR / f"terminal-stats-{theme}.svg").write_text(stats_svg, encoding="utf-8", newline="\n")
+    stats_svg = render_stats_svg("dark", stats, post_count, now_cst)
+    (ASSETS_DIR / "terminal-stats.svg").write_text(stats_svg, encoding="utf-8", newline="\n")
 
-        snake_path = ASSETS_DIR / f"snake-{theme}.svg"
-        if not snake_path.exists():
-            snake_path.write_text(render_initial_snake_svg(theme), encoding="utf-8", newline="\n")
+    raw_snake_env = os.environ.get("SNAKE_RAW_PATH")
+    raw_snake_candidates = [
+        Path(raw_snake_env) if raw_snake_env else None,
+        ASSETS_DIR / "snake-dark.svg",
+    ]
+    for candidate in raw_snake_candidates:
+        if candidate and candidate.exists():
+            raw_snake = candidate.read_text(encoding="utf-8")
+            wrapped_snake = render_terminal_snake_svg(raw_snake)
+            (ASSETS_DIR / "terminal-snake.svg").write_text(
+                wrapped_snake, encoding="utf-8", newline="\n"
+            )
+            break
 
     update_readme_posts(posts)
-    print(f"[ok] Updated terminal SVGs and {len(posts)} blog posts ({post_count} total).")
+    print(f"[ok] Updated dark terminal SVGs and {len(posts)} blog posts ({post_count} total).")
 
 
 if __name__ == "__main__":

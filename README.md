@@ -1,9 +1,5 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-hero-light.svg" />
-    <img alt="Dwe1l0nthepast Terminal Profile" src="./assets/terminal-hero-dark.svg" width="100%" />
-  </picture>
+  <img alt="Dwe1l0nthepast Terminal Profile" src="./assets/terminal-hero.svg" width="100%" />
 </div>
 
 <br />
@@ -37,11 +33,7 @@
 ### `❯ gh-stat --overview`
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-stats-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-stats-light.svg" />
-    <img alt="Dwe1l0nthepast GitHub Stats" src="./assets/terminal-stats-dark.svg" width="100%" />
-  </picture>
+  <img alt="Dwe1l0nthepast GitHub Stats" src="./assets/terminal-stats.svg" width="100%" />
 </div>
 
 <br />
@@ -49,11 +41,7 @@
 ### `❯ ./snake --contributions`
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg" />
-    <img alt="GitHub Contribution Snake" src="./assets/snake-dark.svg" width="100%" />
-  </picture>
+  <img alt="GitHub Contribution Snake" src="./assets/terminal-snake.svg" width="100%" />
 </div>
 
 <br />
