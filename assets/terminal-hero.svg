@@ -377,66 +377,62 @@
   <text x="56" y="340" class="mono" font-size="11" fill="#8b949e">SYS: BUILDING &amp; WRITING</text>
 
   <!-- Right Panel: Neofetch System Specs -->
-  <text x="270" y="106" class="mono" font-size="14.5" font-weight="700">
+  <text x="270" y="108" class="mono" font-size="14.5" font-weight="700">
     <tspan fill="#3fb950">dwe1l0nthepast</tspan><tspan fill="#6e7681">@</tspan><tspan fill="#58a6ff">github</tspan>
   </text>
-  <line x1="270" y1="118" x2="822" y2="118" stroke="#38404a" stroke-width="1" />
+  <line x1="270" y1="121" x2="822" y2="121" stroke="#38404a" stroke-width="1" />
 
   <!-- Core Info -->
   <g class="mono" font-size="12.8">
-    <text x="270" y="142" font-weight="700" fill="#58a6ff">Location</text>
-    <text x="350" y="142" fill="#6e7681">:</text>
-    <text x="364" y="142" fill="#e6edf3">Jinan, Shandong, China (UTC+8)</text>
+    <text x="270" y="147" font-weight="700" fill="#58a6ff">Location</text>
+    <text x="350" y="147" fill="#6e7681">:</text>
+    <text x="364" y="147" fill="#e6edf3">Jinan, Shandong, China (UTC+8)</text>
 
-    <text x="270" y="165" font-weight="700" fill="#58a6ff">Focus</text>
-    <text x="350" y="165" fill="#6e7681">:</text>
-    <text x="364" y="165" fill="#e6edf3">OS Internals · Networking · C/C++ · CLI Tools</text>
+    <text x="270" y="173" font-weight="700" fill="#58a6ff">Focus</text>
+    <text x="350" y="173" fill="#6e7681">:</text>
+    <text x="364" y="173" fill="#e6edf3">OS Internals · Networking · C/C++ · CLI Tools</text>
 
-    <text x="270" y="188" font-weight="700" fill="#58a6ff">Stack</text>
-    <text x="350" y="188" fill="#6e7681">:</text>
-    <text x="364" y="188" fill="#e6edf3">C/C++ · Python · TypeScript · Go · Qt · Astro</text>
+    <text x="270" y="199" font-weight="700" fill="#58a6ff">Stack</text>
+    <text x="350" y="199" fill="#6e7681">:</text>
+    <text x="364" y="199" fill="#e6edf3">C/C++ · Python · TypeScript · Go · Qt · Astro</text>
 
-    <text x="270" y="211" font-weight="700" fill="#58a6ff">Blog</text>
-    <text x="350" y="211" fill="#6e7681">:</text>
-    <text x="364" y="211">
+    <text x="270" y="225" font-weight="700" fill="#58a6ff">Blog</text>
+    <text x="350" y="225" fill="#6e7681">:</text>
+    <text x="364" y="225">
       <tspan fill="#f0883e">Dwe1l0nthepast.github.io/blog</tspan><tspan fill="#6e7681" xml:space="preserve"> (46 posts)</tspan>
     </text>
-
-    <text x="270" y="234" font-weight="700" fill="#58a6ff">Motto</text>
-    <text x="350" y="234" fill="#6e7681">:</text>
-    <text x="364" y="234" fill="#8b949e">把一件事情向别人讲清楚，才是真正掌握了它</text>
   </g>
 
-  <line x1="270" y1="250" x2="822" y2="250" stroke="#262c36" stroke-width="1" stroke-dasharray="4 3" />
+  <line x1="270" y1="243" x2="822" y2="243" stroke="#262c36" stroke-width="1" stroke-dasharray="4 3" />
 
   <!-- Live Telemetry -->
   <g class="mono" font-size="12.8">
-    <text x="270" y="274" font-weight="700" fill="#bc8cff">Commits</text>
-    <text x="350" y="274" fill="#6e7681">:</text>
-    <text x="364" y="274">
+    <text x="270" y="267" font-weight="700" fill="#bc8cff">Commits</text>
+    <text x="350" y="267" fill="#6e7681">:</text>
+    <text x="364" y="267">
       <tspan fill="#3fb950" font-weight="600">421</tspan><tspan fill="#8b949e" xml:space="preserve"> contributions in the last year</tspan>
     </text>
 
-    <text x="270" y="297" font-weight="700" fill="#bc8cff">Repos</text>
-    <text x="350" y="297" fill="#6e7681">:</text>
-    <text x="364" y="297" fill="#e6edf3">17 public repositories · active since 2021</text>
+    <text x="270" y="293" font-weight="700" fill="#bc8cff">Repos</text>
+    <text x="350" y="293" fill="#6e7681">:</text>
+    <text x="364" y="293" fill="#e6edf3">17 public repositories · active since 2021</text>
 
-    <text x="270" y="320" font-weight="700" fill="#bc8cff">Contact</text>
-    <text x="350" y="320" fill="#6e7681">:</text>
-    <text x="364" y="320" fill="#8b949e">1776122348@qq.com</text>
+    <text x="270" y="319" font-weight="700" fill="#bc8cff">Contact</text>
+    <text x="350" y="319" fill="#6e7681">:</text>
+    <text x="364" y="319" fill="#8b949e">1776122348@qq.com</text>
   </g>
 
   <!-- ANSI Terminal Palette -->
   <g>
-    <rect x="270" y="335" width="28" height="14" rx="3" fill="#484f58" />
-    <rect x="304" y="335" width="28" height="14" rx="3" fill="#ff7b72" />
-    <rect x="338" y="335" width="28" height="14" rx="3" fill="#3fb950" />
-    <rect x="372" y="335" width="28" height="14" rx="3" fill="#d29922" />
-    <rect x="406" y="335" width="28" height="14" rx="3" fill="#58a6ff" />
-    <rect x="440" y="335" width="28" height="14" rx="3" fill="#bc8cff" />
-    <rect x="474" y="335" width="28" height="14" rx="3" fill="#39c5cf" />
-    <rect x="508" y="335" width="28" height="14" rx="3" fill="#f0883e" />
-    <text x="550" y="346" class="mono" font-size="10.5" fill="#6e7681">ansi-8 · terminal</text>
+    <rect x="270" y="336" width="28" height="14" rx="3" fill="#484f58" />
+    <rect x="304" y="336" width="28" height="14" rx="3" fill="#ff7b72" />
+    <rect x="338" y="336" width="28" height="14" rx="3" fill="#3fb950" />
+    <rect x="372" y="336" width="28" height="14" rx="3" fill="#d29922" />
+    <rect x="406" y="336" width="28" height="14" rx="3" fill="#58a6ff" />
+    <rect x="440" y="336" width="28" height="14" rx="3" fill="#bc8cff" />
+    <rect x="474" y="336" width="28" height="14" rx="3" fill="#39c5cf" />
+    <rect x="508" y="336" width="28" height="14" rx="3" fill="#f0883e" />
+    <text x="550" y="347" class="mono" font-size="10.5" fill="#6e7681">ansi-8 · terminal</text>
   </g>
 
   <!-- Bottom Interactive Prompt -->

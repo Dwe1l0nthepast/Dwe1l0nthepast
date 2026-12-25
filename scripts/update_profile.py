@@ -153,7 +153,7 @@ def fetch_rss_posts(limit: int = 5) -> tuple[list[dict[str, str]], int]:
 def fetch_github_stats() -> dict:
     """Fetch live profile metrics from GitHub GraphQL API when token is available."""
     fallback = {
-        "contributions": 420,
+        "contributions": 421,
         "public_repos": 17,
         "stars": 0,
         "followers": 3,
@@ -292,7 +292,7 @@ def render_hero_svg(theme_name: str, stats: dict, post_count: int) -> str:
     cat_svg = render_cat_pixels(origin_x=44, origin_y=114, cell=8)
 
     swatches = "\n    ".join(
-        f'<rect x="{270 + i * 34}" y="335" width="28" height="14" rx="3" fill="{color}" />'
+        f'<rect x="{270 + i * 34}" y="336" width="28" height="14" rx="3" fill="{color}" />'
         for i, color in enumerate(t["ansi"])
     )
 
@@ -358,59 +358,55 @@ def render_hero_svg(theme_name: str, stats: dict, post_count: int) -> str:
   <text x="56" y="340" class="mono" font-size="11" fill="{t['subtext']}">SYS: BUILDING &amp; WRITING</text>
 
   <!-- Right Panel: Neofetch System Specs -->
-  <text x="270" y="106" class="mono" font-size="14.5" font-weight="700">
+  <text x="270" y="108" class="mono" font-size="14.5" font-weight="700">
     <tspan fill="{t['green']}">dwe1l0nthepast</tspan><tspan fill="{t['muted']}">@</tspan><tspan fill="{t['cyan']}">github</tspan>
   </text>
-  <line x1="270" y1="118" x2="822" y2="118" stroke="{t['border']}" stroke-width="1" />
+  <line x1="270" y1="121" x2="822" y2="121" stroke="{t['border']}" stroke-width="1" />
 
   <!-- Core Info -->
   <g class="mono" font-size="12.8">
-    <text x="270" y="142" font-weight="700" fill="{t['cyan']}">Location</text>
-    <text x="350" y="142" fill="{t['muted']}">:</text>
-    <text x="364" y="142" fill="{t['text']}">Jinan, Shandong, China (UTC+8)</text>
+    <text x="270" y="147" font-weight="700" fill="{t['cyan']}">Location</text>
+    <text x="350" y="147" fill="{t['muted']}">:</text>
+    <text x="364" y="147" fill="{t['text']}">Jinan, Shandong, China (UTC+8)</text>
 
-    <text x="270" y="165" font-weight="700" fill="{t['cyan']}">Focus</text>
-    <text x="350" y="165" fill="{t['muted']}">:</text>
-    <text x="364" y="165" fill="{t['text']}">OS Internals · Networking · C/C++ · CLI Tools</text>
+    <text x="270" y="173" font-weight="700" fill="{t['cyan']}">Focus</text>
+    <text x="350" y="173" fill="{t['muted']}">:</text>
+    <text x="364" y="173" fill="{t['text']}">OS Internals · Networking · C/C++ · CLI Tools</text>
 
-    <text x="270" y="188" font-weight="700" fill="{t['cyan']}">Stack</text>
-    <text x="350" y="188" fill="{t['muted']}">:</text>
-    <text x="364" y="188" fill="{t['text']}">C/C++ · Python · TypeScript · Go · Qt · Astro</text>
+    <text x="270" y="199" font-weight="700" fill="{t['cyan']}">Stack</text>
+    <text x="350" y="199" fill="{t['muted']}">:</text>
+    <text x="364" y="199" fill="{t['text']}">C/C++ · Python · TypeScript · Go · Qt · Astro</text>
 
-    <text x="270" y="211" font-weight="700" fill="{t['cyan']}">Blog</text>
-    <text x="350" y="211" fill="{t['muted']}">:</text>
-    <text x="364" y="211">
+    <text x="270" y="225" font-weight="700" fill="{t['cyan']}">Blog</text>
+    <text x="350" y="225" fill="{t['muted']}">:</text>
+    <text x="364" y="225">
       <tspan fill="{t['orange']}">Dwe1l0nthepast.github.io/blog</tspan><tspan fill="{t['muted']}" xml:space="preserve"> ({post_count} posts)</tspan>
     </text>
-
-    <text x="270" y="234" font-weight="700" fill="{t['cyan']}">Motto</text>
-    <text x="350" y="234" fill="{t['muted']}">:</text>
-    <text x="364" y="234" fill="{t['subtext']}">把一件事情向别人讲清楚，才是真正掌握了它</text>
   </g>
 
-  <line x1="270" y1="250" x2="822" y2="250" stroke="{t['border_soft']}" stroke-width="1" stroke-dasharray="4 3" />
+  <line x1="270" y1="243" x2="822" y2="243" stroke="{t['border_soft']}" stroke-width="1" stroke-dasharray="4 3" />
 
   <!-- Live Telemetry -->
   <g class="mono" font-size="12.8">
-    <text x="270" y="274" font-weight="700" fill="{t['purple']}">Commits</text>
-    <text x="350" y="274" fill="{t['muted']}">:</text>
-    <text x="364" y="274">
+    <text x="270" y="267" font-weight="700" fill="{t['purple']}">Commits</text>
+    <text x="350" y="267" fill="{t['muted']}">:</text>
+    <text x="364" y="267">
       <tspan fill="{t['green']}" font-weight="600">{contributions}</tspan><tspan fill="{t['subtext']}" xml:space="preserve"> contributions in the last year</tspan>
     </text>
 
-    <text x="270" y="297" font-weight="700" fill="{t['purple']}">Repos</text>
-    <text x="350" y="297" fill="{t['muted']}">:</text>
-    <text x="364" y="297" fill="{t['text']}">{public_repos} public repositories · active since {created_year}</text>
+    <text x="270" y="293" font-weight="700" fill="{t['purple']}">Repos</text>
+    <text x="350" y="293" fill="{t['muted']}">:</text>
+    <text x="364" y="293" fill="{t['text']}">{public_repos} public repositories · active since {created_year}</text>
 
-    <text x="270" y="320" font-weight="700" fill="{t['purple']}">Contact</text>
-    <text x="350" y="320" fill="{t['muted']}">:</text>
-    <text x="364" y="320" fill="{t['subtext']}">{escape(EMAIL)}</text>
+    <text x="270" y="319" font-weight="700" fill="{t['purple']}">Contact</text>
+    <text x="350" y="319" fill="{t['muted']}">:</text>
+    <text x="364" y="319" fill="{t['subtext']}">{escape(EMAIL)}</text>
   </g>
 
   <!-- ANSI Terminal Palette -->
   <g>
     {swatches}
-    <text x="550" y="346" class="mono" font-size="10.5" fill="{t['muted']}">ansi-8 · terminal</text>
+    <text x="550" y="347" class="mono" font-size="10.5" fill="{t['muted']}">ansi-8 · terminal</text>
   </g>
 
   <!-- Bottom Interactive Prompt -->
