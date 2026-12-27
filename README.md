@@ -19,11 +19,11 @@
 ### `❯ tail -n 5 ~/blog/rss.xml`
 
 <!-- BLOG-POST-LIST:START -->
-- `2026-12-26` · [日常练习 #01（2026-12-26）：数字反向输出、闰年判断、素数试除与二分查找](https://dwe1l0nthepast.github.io/blog/posts/daily-practice-2026-12-26/)
-- `2026-12-26` · [LeetCode 189. 轮转数组：从暴力右移到「左右手三次翻转法」的直觉破局](https://dwe1l0nthepast.github.io/blog/posts/leetcode-189-rotate-array/)
-- `2026-12-26` · [时间复杂度完全指南：从渐近符号、全谱系复杂度图谱到递推与摊还分析](https://dwe1l0nthepast.github.io/blog/posts/time-complexity-complete-guide/)
-- `2026-12-18` · [从 task_struct 到物理内存：彻底打通 mm_struct、虚拟地址空间与物理地址](https://dwe1l0nthepast.github.io/blog/posts/linux-task-struct-mm-struct-virtual-to-physical-memory/)
-- `2026-11-16` · [C++ 对象模型探秘：从菱形虚继承内存拓扑到虚表 Thunk 机制](https://dwe1l0nthepast.github.io/blog/posts/cpp-virtual-inheritance-and-vtable-internals/)
+- `2026-12-27` · [单链表指针彻底讲透：为什么非空尾插传一级指针能成功，以及何时必须用二级指针](https://dwe1l0nthepast.github.io/blog/posts/c-linked-list-single-vs-double-pointer/)
+- `2026-12-27` · [LeetCode 88. 合并两个有序数组：为什么必须「逆向三指针」从后往前填？](https://dwe1l0nthepast.github.io/blog/posts/leetcode-88-merge-sorted-array/)
+- `2026-12-27` · [LeetCode 27. 移除元素：从暴力挪动到同向快慢指针与相向头尾交换](https://dwe1l0nthepast.github.io/blog/posts/leetcode-27-remove-element/)
+- `2026-12-27` · [LeetCode 26. 删除有序数组中的重复项：快慢指针原地去重与「保留 k 项」通用模板](https://dwe1l0nthepast.github.io/blog/posts/leetcode-26-remove-duplicates-from-sorted-array/)
+- `2026-12-27` · [手写数据结构 #01：动态顺序表（SeqList）的完整 C 实现与工程级重构](https://dwe1l0nthepast.github.io/blog/posts/ds-impl-01-dynamic-seqlist/)
 <!-- BLOG-POST-LIST:END -->
 
 > `→` 全部文章见 **[Dwe1l0nthepast's Blog](https://Dwe1l0nthepast.github.io/blog/)** · **[RSS 订阅](https://Dwe1l0nthepast.github.io/blog/rss.xml)**
