@@ -19,11 +19,11 @@
 ### `❯ tail -n 5 ~/blog/rss.xml`
 
 <!-- BLOG-POST-LIST:START -->
-- `2026-12-28` · [彻底讲透回调函数与 Linux 五大 I/O 模型：从 C/C++ 底层机制、单线程事件循环到同步/异步与阻塞/非阻塞](https://dwe1l0nthepast.github.io/blog/posts/callback-and-linux-io-models-deep-dive/)
-- `2026-12-27` · [单链表指针彻底讲透：为什么非空尾插传一级指针能成功，以及何时必须用二级指针](https://dwe1l0nthepast.github.io/blog/posts/c-linked-list-single-vs-double-pointer/)
-- `2026-12-27` · [LeetCode 88. 合并两个有序数组：为什么必须「逆向三指针」从后往前填？](https://dwe1l0nthepast.github.io/blog/posts/leetcode-88-merge-sorted-array/)
-- `2026-12-27` · [LeetCode 27. 移除元素：从暴力挪动到同向快慢指针与相向头尾交换](https://dwe1l0nthepast.github.io/blog/posts/leetcode-27-remove-element/)
-- `2026-12-27` · [LeetCode 26. 删除有序数组中的重复项：快慢指针原地去重与「保留 k 项」通用模板](https://dwe1l0nthepast.github.io/blog/posts/leetcode-26-remove-duplicates-from-sorted-array/)
+- `2026-12-30` · [彻底搞懂虚拟地址空间：代码没执行时有地址吗？地址从哪来？跑起来的程序又住在哪？](https://dwe1l0nthepast.github.io/blog/posts/virtual-address-space-deep-dive/)
+- `2026-12-30` · [彻底讲透链接器与加载器：从 .o 目标文件、ELF 重定位、PLT/GOT 到程序启动全链路](https://dwe1l0nthepast.github.io/blog/posts/linkers-and-loaders-deep-dive/)
+- `2026-12-29` · [C# 与 .NET 全景导览：从发展脉络、CLR 运行时架构到现代生态术语全解](https://dwe1l0nthepast.github.io/blog/posts/csharp-and-dotnet-panorama/)
+- `2026-12-29` · [LeetCode 206. 反转链表：三指针迭代「头插四步曲」与递归回溯断环深度图解](https://dwe1l0nthepast.github.io/blog/posts/leetcode-206-reverse-linked-list/)
+- `2026-12-29` · [日常练习 #02（2026-12-29）：打印整数每一位、冒泡排序、交换一维数组与汉明距离](https://dwe1l0nthepast.github.io/blog/posts/daily-practice-2026-12-29/)
 <!-- BLOG-POST-LIST:END -->
 
 > `→` 全部文章见 **[Dwe1l0nthepast's Blog](https://Dwe1l0nthepast.github.io/blog/)** · **[RSS 订阅](https://Dwe1l0nthepast.github.io/blog/rss.xml)**
