@@ -19,11 +19,11 @@
 ### `❯ tail -n 5 ~/blog/rss.xml`
 
 <!-- BLOG-POST-LIST:START -->
-- `2026-12-30` · [彻底搞懂虚拟地址空间：代码没执行时有地址吗？地址从哪来？跑起来的程序又住在哪？](https://dwe1l0nthepast.github.io/blog/posts/virtual-address-space-deep-dive/)
-- `2026-12-30` · [彻底讲透链接器与加载器：从 .o 目标文件、ELF 重定位、PLT/GOT 到程序启动全链路](https://dwe1l0nthepast.github.io/blog/posts/linkers-and-loaders-deep-dive/)
-- `2026-12-29` · [C# 与 .NET 全景导览：从发展脉络、CLR 运行时架构到现代生态术语全解](https://dwe1l0nthepast.github.io/blog/posts/csharp-and-dotnet-panorama/)
-- `2026-12-29` · [LeetCode 206. 反转链表：三指针迭代「头插四步曲」与递归回溯断环深度图解](https://dwe1l0nthepast.github.io/blog/posts/leetcode-206-reverse-linked-list/)
-- `2026-12-29` · [日常练习 #02（2026-12-29）：打印整数每一位、冒泡排序、交换一维数组与汉明距离](https://dwe1l0nthepast.github.io/blog/posts/daily-practice-2026-12-29/)
+- `2026-12-30` · [彻底搞懂 extern "C"：符号修饰（Name Mangling）、报错复现与 C / C++ 双向混编指南](https://dwe1l0nthepast.github.io/blog/posts/cpp-extern-c-deep-dive/)
+- `2026-12-30` · [从数组结构体布局到栈溢出攻防：机器级数据访问、GDB 实战与变长栈帧全解](https://dwe1l0nthepast.github.io/blog/posts/x86-64-arrays-structs-buffer-overflow-and-defenses/)
+- `2026-12-30` · [函数调用的底层编排：x86-64 运行时栈、System V 调用约定、寄存器保存与递归解剖](https://dwe1l0nthepast.github.io/blog/posts/x86-64-procedures-stack-frames-and-calling-convention/)
+- `2026-12-30` · [机器代码如何做决定？深入剖析 x86-64 条件码、分支预测与 cmov、循环模式和 switch 跳转表](https://dwe1l0nthepast.github.io/blog/posts/x86-64-control-flow-branches-cmov-loops-and-switch/)
+- `2026-12-30` · [编译器为什么狂爱用 leaq 做算术？x86-64 整数运算、位移动作与 128 位乘除内幕](https://dwe1l0nthepast.github.io/blog/posts/x86-64-arithmetic-leaq-shifts-and-128bit-ops/)
 <!-- BLOG-POST-LIST:END -->
 
 > `→` 全部文章见 **[Dwe1l0nthepast's Blog](https://Dwe1l0nthepast.github.io/blog/)** · **[RSS 订阅](https://Dwe1l0nthepast.github.io/blog/rss.xml)**
