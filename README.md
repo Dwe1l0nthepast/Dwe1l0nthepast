@@ -19,11 +19,11 @@
 ### `❯ tail -n 5 ~/blog/rss.xml`
 
 <!-- BLOG-POST-LIST:START -->
+- `2027-01-01` · [现代 C++ 格式化库 {fmt} 完全教学指南：核心 API、格式语法全解、容器/时间打印与自定义类型格式化](https://dwe1l0nthepast.github.io/blog/posts/cpp-fmt-library-complete-guide/)
+- `2027-01-01` · [Windows 下 CMake 本地编译安装第三方库（cmake --install + CMAKE_PREFIX_PATH）完全指南：以 fmt 实战并与 vcpkg 共存](https://dwe1l0nthepast.github.io/blog/posts/windows-cmake-install-prefix-path-local-libs-guide/)
+- `2027-01-01` · [Windows 下 vcpkg 全局模式 + CMake + Visual Studio 实战指南：一次安装，多项目共享 GoogleTest 等第三方 C++ 库](https://dwe1l0nthepast.github.io/blog/posts/windows-vcpkg-classic-mode-cmake-vs-guide/)
 - `2026-12-30` · [彻底搞懂 extern "C"：符号修饰（Name Mangling）、报错复现与 C / C++ 双向混编指南](https://dwe1l0nthepast.github.io/blog/posts/cpp-extern-c-deep-dive/)
 - `2026-12-30` · [从数组结构体布局到栈溢出攻防：机器级数据访问、GDB 实战与变长栈帧全解](https://dwe1l0nthepast.github.io/blog/posts/x86-64-arrays-structs-buffer-overflow-and-defenses/)
-- `2026-12-30` · [函数调用的底层编排：x86-64 运行时栈、System V 调用约定、寄存器保存与递归解剖](https://dwe1l0nthepast.github.io/blog/posts/x86-64-procedures-stack-frames-and-calling-convention/)
-- `2026-12-30` · [机器代码如何做决定？深入剖析 x86-64 条件码、分支预测与 cmov、循环模式和 switch 跳转表](https://dwe1l0nthepast.github.io/blog/posts/x86-64-control-flow-branches-cmov-loops-and-switch/)
-- `2026-12-30` · [编译器为什么狂爱用 leaq 做算术？x86-64 整数运算、位移动作与 128 位乘除内幕](https://dwe1l0nthepast.github.io/blog/posts/x86-64-arithmetic-leaq-shifts-and-128bit-ops/)
 <!-- BLOG-POST-LIST:END -->
 
 > `→` 全部文章见 **[Dwe1l0nthepast's Blog](https://Dwe1l0nthepast.github.io/blog/)** · **[RSS 订阅](https://Dwe1l0nthepast.github.io/blog/rss.xml)**
